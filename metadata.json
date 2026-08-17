@@ -1,0 +1,6 @@
+{
+  "name": "House Price Predictor",
+  "description": "A dashboard for predicting real estate market trends and house prices using historical data, regional indices, employment rates, and sentiment analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
